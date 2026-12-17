@@ -1,0 +1,143 @@
+{
+  "entities": {
+    "MatchRecord": {
+      "title": "Match Record",
+      "description": "Complete or mid-game Connect-5 match transcript including moves, board places, AI evaluations, and invalidated loss plies.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "matchId": { "type": "string" },
+        "outcome": { "type": "string", "enum": ["ai_win", "ai_loss", "draw", "incomplete"] },
+        "aiSide": { "type": "integer" },
+        "humanSide": { "type": "integer" },
+        "moves": { "type": "array", "items": { "type": "integer" } },
+        "places": { "type": "array", "items": { "type": "string" } },
+        "ply": { "type": "integer" },
+        "aiEvalSummary": { "type": "string" },
+        "invalidatedPlies": { "type": "array", "items": { "type": "integer" } },
+        "clientTimestamp": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "matchId",
+        "outcome",
+        "aiSide",
+        "humanSide",
+        "moves",
+        "places",
+        "ply",
+        "aiEvalSummary",
+        "invalidatedPlies",
+        "clientTimestamp",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ExperienceEntry": {
+      "title": "Experience Cache Entry",
+      "description": "Engine persistent searched position and best move line (C5EXP_V2).",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "keyHex": { "type": "string" },
+        "rawLine": { "type": "string" },
+        "bestMove": { "type": "integer" },
+        "score": { "type": "integer" },
+        "depth": { "type": "integer" },
+        "ply": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "keyHex",
+        "rawLine",
+        "bestMove",
+        "score",
+        "depth",
+        "ply",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "LossAvoidanceEntry": {
+      "title": "Loss and Draw Avoidance Entry",
+      "description": "Engine persistent mistake penalty and bad-position root bias (C5LOSS_V2).",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "entryId": { "type": "string" },
+        "kind": { "type": "string", "enum": ["M", "P"] },
+        "keyHex": { "type": "string" },
+        "rawLine": { "type": "string" },
+        "move": { "type": "integer" },
+        "lossCount": { "type": "integer" },
+        "drawCount": { "type": "integer" },
+        "bias": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "entryId",
+        "kind",
+        "keyHex",
+        "rawLine",
+        "move",
+        "lossCount",
+        "drawCount",
+        "bias",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "ClientMoveEntry": {
+      "title": "Client Move Cache Entry",
+      "description": "Mirror-canonical client move cache entry for instant deterministic replies.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string" },
+        "boardKey": { "type": "string" },
+        "move": { "type": "integer" },
+        "source": { "type": "string" },
+        "score": { "type": "integer" },
+        "depth": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "boardKey",
+        "move",
+        "source",
+        "score",
+        "depth",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "auth": {
+    "providers": ["google.com"]
+  },
+  "firestore": {
+    "/users/{userId}/matches/{matchId}": {
+      "schema": { "$ref": "#/entities/MatchRecord" },
+      "description": "Owner-scoped match logs (wins, losses, draws, and stopped/incomplete games)."
+    },
+    "/users/{userId}/experience/{keyHex}": {
+      "schema": { "$ref": "#/entities/ExperienceEntry" },
+      "description": "Owner-scoped engine experience_cache entries."
+    },
+    "/users/{userId}/lossAvoidances/{entryId}": {
+      "schema": { "$ref": "#/entities/LossAvoidanceEntry" },
+      "description": "Owner-scoped engine loss_memory entries."
+    },
+    "/users/{userId}/clientMoves/{boardDocId}": {
+      "schema": { "$ref": "#/entities/ClientMoveEntry" },
+      "description": "Owner-scoped deterministic client move cache entries."
+    }
+  }
+}

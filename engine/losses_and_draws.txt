@@ -1,0 +1,151 @@
+# Connect-5 Saved Losses, Draws & Incomplete Games (Newest Last)
+
+=== [INCOMPLETE] 2026-12-10T11:19:32.646Z | AI=P2 | Starter=Human/Pro(P1) | Plies=11 | Match=m-mxhgsgmn-1y0cp ===
+Moves(0-8): [4,4,4,4,4,4,4,2,2,2,2]
+Places: E1 E2 E3 E4 E5 E6 E7 C1 C2 C3 C4
+AI Evals: p1:E2(sc=-143,d=19,opening_book) p3:E4(sc=-54,d=19,opening_book) p5:E6(sc=-87,d=17,opening_book) p7:C1(sc=-55,d=20,search) p9:C3(sc=-48,d=21,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-10T11:20:20.518Z | AI=P2 | Starter=Human/Pro(P1) | Plies=24 | Match=m-mxhgsvs6-af3qq ===
+Moves(0-8): [4,4,4,4,4,4,4,2,2,2,2,2,2,2,6,6,6,6,6,3,6,8,6,3]
+Places: E1 E2 E3 E4 E5 E6 E7 C1 C2 C3 C4 C5 C6 C7 G1 G2 G3 G4 G5 D1 G6 I1 G7 D2
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book:cache) p5:E6(sc=-87,d=17,opening_book:cache) p7:C1(sc=-55,d=20,search:cache) p9:C3(sc=-48,d=21,search:cache) p11:C5(sc=-51,d=21,experience_instant) p13:C7(sc=-67,d=21,search) p15:G2(sc=-49,d=21,search) p17:G4(sc=-63,d=22,search) p19:D1(sc=-45,d=21,search) p21:I1(sc=10,d=23,search) p23:D2(sc=106,d=22,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-10T11:20:52.926Z | AI=P2 | Starter=Human/Pro(P1) | Plies=18 | Match=m-mxhgtwta-h65m2 ===
+Moves(0-8): [4,4,4,4,4,4,4,2,5,5,5,2,5,5,5,2,5,2]
+Places: E1 E2 E3 E4 E5 E6 E7 C1 F1 F2 F3 C2 F4 F5 F6 C3 F7 C4
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book:cache) p5:E6(sc=-87,d=17,opening_book:cache) p7:C1(sc=-55,d=20,search:cache) p9:F2(sc=10,d=19,search) p11:C2(sc=76,d=19,search) p13:F5(sc=334,d=19,search) p15:C3(sc=358,d=19,search) p17:C4(sc=526,d=20,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-10T11:21:10.742Z | AI=P1 | Starter=Computer(P1) | Plies=9 | Match=m-mxhgumot-wziid ===
+Moves(0-8): [4,4,4,4,4,4,6,4,5]
+Places: E1 E2 E3 E4 E5 E6 G1 E7 F1
+AI Evals: p0:E1(sc=115,d=19,opening_book) p2:E3(sc=170,d=19,opening_book:cache) p4:E5(sc=116,d=17,opening_book:cache) p6:G1(sc=88,d=19,experience_instant:cache) p8:F1(sc=165,d=19,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-10T11:27:07.316Z | AI=P1 | Starter=Computer(P1) | Plies=19 | Match=m-mxhguzzi-hq0vm ===
+Moves(0-8): [4,7,4,7,4,7,4,4,4,8,7,7,2,0,5,3,5,4,3]
+Places: E1 H1 E2 H2 E3 H3 E4 E5 E6 I1 H4 H5 C1 A1 F1 D1 F2 E7 D2
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E2(sc=221,d=18,opening_book) p4:E3(sc=524,d=18,search) p6:E4(sc=706,d=19,search) p8:E6(sc=715,d=18,search) p10:H4(sc=914,d=18,search) p12:C1(sc=982,d=18,search) p14:F1(sc=1262,d=19,search) p16:F2(sc=1422,d=19,search) p18:D2(sc=1584,d=19,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-10T15:27:34.761Z | AI=P2 | Starter=Human/Pro(P1) | Plies=7 | Match=m-mxhpnfyh-iha99 ===
+Moves(0-8): [3,3,4,3,4,3,4]
+Places: D1 D2 E1 D3 E2 D4 E3
+AI Evals: p1:D2(sc=-64,d=19,opening_book:cache) p3:D3(sc=45,d=18,opening_book) p5:D4(sc=266,d=20,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-10T23:10:10.959Z | AI=P2 | Starter=Human/Pro(P1) | Plies=14 | Match=m-mxi3t7xx-fh7de ===
+Moves(0-8): [5,5,5,5,5,5,5,6,6,6,6,6,6,4]
+Places: F1 F2 F3 F4 F5 F6 F7 G1 G2 G3 G4 G5 G6 E1
+AI Evals: p1:F2(sc=-64,d=19,opening_book:cache) p3:F4(sc=-60,d=18,opening_book:cache) p5:F6(sc=-88,d=18,search:cache) p7:G1(sc=-21,d=18,search:cache) p9:G3(sc=-6,d=19,search:cache) p11:G5(sc=57,d=20,search) p13:E1(sc=106,d=20,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-10T23:48:35.297Z | AI=P2 | Starter=Human/Pro(P1) | Plies=36 | Match=m-mxi5ape2-3djer ===
+Moves(0-8): [4,4,4,4,4,4,4,2,8,2,6,7,7,2,6,6,6,2,2,6,6,2,2,6,1,1,1,7,5,5,0,5,7,1,1,5]
+Places: E1 E2 E3 E4 E5 E6 E7 C1 I1 C2 G1 H1 H2 C3 G2 G3 G4 C4 C5 G5 G6 C6 C7 G7 B1 B2 B3 H3 F1 F2 A1 F3 H4 B4 B5 F4
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book:cache) p5:E6(sc=-87,d=17,opening_book:cache) p7:C1(sc=-55,d=20,search:cache) p9:C2(sc=-45,d=19,search) p11:H1(sc=137,d=20,search) p13:C3(sc=163,d=20,search) p15:G3(sc=315,d=20,search) p17:C4(sc=368,d=20,search) p19:G5(sc=350,d=21,search) p21:C6(sc=375,d=21,search) p23:G7(sc=381,d=22,search) p25:B2(sc=515,d=23,search) p27:H3(sc=530,d=22,search) p29:F2(sc=559,d=23,search) p31:F3(sc=697,d=22,search) p33:B4(sc=99976,d=16,search) p35:F4(sc=99978,d=11,search)
+Invalidated Plies: -
+
+=== [LOSS] 2026-12-11T00:05:07.501Z | AI=P1 | Starter=Computer(P1) | Plies=62 | Match=m-mxi5vd2m-bpsxo ===
+Moves(0-8): [4,4,4,4,4,4,6,3,3,3,3,3,3,4,7,8,8,8,3,8,8,8,7,8,0,0,2,0,7,7,7,7,7,6,5,5,2,2,2,5,5,6,6,6,6,6,1,1,1,1,1,1,1,0,0,0,0,5,5,5,2,2]
+Places: E1 E2 E3 E4 E5 E6 G1 D1 D2 D3 D4 D5 D6 E7 H1 I1 I2 I3 D7 I4 I5 I6 H2 I7 A1 A2 C1 A3 H3 H4 H5 H6 H7 G2 F1 F2 C2 C3 C4 F3 F4 G3 G4 G5 G6 G7 B1 B2 B3 B4 B5 B6 B7 A4 A5 A6 A7 F5 F6 F7 C5 C6
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E3(sc=170,d=19,opening_book:cache) p4:E5(sc=116,d=17,opening_book:cache) p6:G1(sc=88,d=19,experience_instant:cache) p8:D2(sc=153,d=19,search) p10:D4(sc=144,d=20,search) p12:D6(sc=115,d=19,search) p14:H1(sc=115,d=19,search) p16:I2(sc=152,d=19,search) p18:D7(sc=112,d=19,search) p20:I5(sc=118,d=19,search) p22:H2(sc=104,d=19,search) p24:A1(sc=103,d=20,search) p26:C1(sc=215,d=20,search) p28:H3(sc=201,d=22,search) p30:H5(sc=164,d=23,search) p32:H7(sc=-518,d=22,search) p34:F1(sc=-99973,d=13,search) p36:C2(sc=-99975,d=17,search) p38:C4(sc=-99977,d=1,search) p40:F4(sc=-99979,d=13,search) p42:G4(sc=-99981,d=10,search) p44:G6(sc=-99983,d=1,search) p46:B1(sc=-99985,d=1,search) p48:B3(sc=-99987,d=5,search) p50:B5(sc=-99989,d=6,search) p52:B7(sc=-99991,d=1,search) p54:A5(sc=0,d=0,only_safe_move) p56:A7(sc=0,d=0,only_safe_move) p58:F6(sc=0,d=1,forced_block) p60:C5(sc=0,d=0,forced_single_legal)
+Invalidated Plies: 52,50,48,46,44,42,40,38,36,34,32,30,28,26
+
+=== [INCOMPLETE] 2026-12-11T13:24:32.547Z | AI=P2 | Starter=Human/Pro(P1) | Plies=32 | Match=m-mxj0k09x-oqjit ===
+Moves(0-8): [4,4,4,4,4,4,4,2,2,2,2,2,2,2,6,6,6,6,6,3,6,8,6,3,3,1,3,3,3,3,1,0]
+Places: E1 E2 E3 E4 E5 E6 E7 C1 C2 C3 C4 C5 C6 C7 G1 G2 G3 G4 G5 D1 G6 I1 G7 D2 D3 B1 D4 D5 D6 D7 B2 A1
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book:cache) p5:E6(sc=-87,d=17,opening_book:cache) p7:C1(sc=-55,d=20,search:cache) p9:C3(sc=-48,d=21,search:cache) p11:C5(sc=-51,d=21,experience_instant:cache) p13:C7(sc=-67,d=21,search:cache) p15:G2(sc=-49,d=21,search:cache) p17:G4(sc=-63,d=22,search:cache) p19:D1(sc=-45,d=21,search:cache) p21:I1(sc=10,d=23,search:cache) p23:D2(sc=106,d=22,search:cache) p25:B1(sc=81,d=22,search:cache) p27:D5(sc=128,d=22,search:cache) p29:D7(sc=187,d=24,search:cache) p31:A1(sc=-273,d=25,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-11T13:27:32.818Z | AI=P1 | Starter=Computer(P1) | Plies=13 | Match=m-mxj0see2-epvte ===
+Moves(0-8): [4,4,4,4,4,4,6,6,6,1,5,3,8]
+Places: E1 E2 E3 E4 E5 E6 G1 G2 G3 B1 F1 D1 I1
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E3(sc=170,d=19,opening_book:cache) p4:E5(sc=116,d=17,opening_book:cache) p6:G1(sc=88,d=19,experience_instant:cache) p8:G3(sc=127,d=18,search:cache) p10:F1(sc=427,d=19,search) p12:I1(sc=528,d=20,search)
+Invalidated Plies: -
+
+=== [LOSS] 2026-12-11T13:32:07.063Z | AI=P1 | Starter=Computer(P1) | Plies=58 | Match=m-mxj0tckz-vc98v ===
+Moves(0-8): [4,4,4,4,4,4,6,8,3,5,3,5,3,5,5,6,5,8,2,0,5,4,6,5,0,0,1,1,6,6,6,6,8,0,0,1,1,1,2,2,2,2,2,2,1,1,0,0,8,8,8,8,3,3,7,3,3,7]
+Places: E1 E2 E3 E4 E5 E6 G1 I1 D1 F1 D2 F2 D3 F3 F4 G2 F5 I2 C1 A1 F6 E7 G3 F7 A2 A3 B1 B2 G4 G5 G6 G7 I3 A4 A5 B3 B4 B5 C2 C3 C4 C5 C6 C7 B6 B7 A6 A7 I4 I5 I6 I7 D4 D5 H1 D6 D7 H2
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E3(sc=170,d=19,opening_book:cache) p4:E5(sc=116,d=17,opening_book:cache) p6:G1(sc=88,d=19,experience_instant:cache) p8:D1(sc=143,d=20,search) p10:D2(sc=109,d=20,search) p12:D3(sc=293,d=22,search) p14:F4(sc=364,d=20,search) p16:F5(sc=372,d=19,search) p18:C1(sc=425,d=19,search) p20:F6(sc=636,d=19,search) p22:G3(sc=442,d=19,search) p24:A2(sc=303,d=19,search) p26:B1(sc=-791,d=20,search) p28:G4(sc=-99969,d=17,search) p30:G6(sc=-99971,d=16,search) p32:I3(sc=-99973,d=11,search) p34:A5(sc=-99975,d=13,search) p36:B4(sc=-99981,d=13,search) p38:C2(sc=-99983,d=7,search) p40:C4(sc=-99985,d=1,search) p42:C6(sc=-99987,d=9,search) p44:B6(sc=-99989,d=1,search) p46:A6(sc=-99991,d=6,search) p48:I4(sc=-99993,d=5,search) p50:I6(sc=-99995,d=3,search) p52:D4(sc=0,d=0,only_safe_move) p54:H1(sc=-99999,d=1,forced_block) p56:D7(sc=-99999,d=1,search)
+Invalidated Plies: 56,50,48,46,44,42,40,38,36,34,32,30,28,26,24,22,20
+
+=== [INCOMPLETE] 2026-12-11T14:08:04.826Z | AI=P2 | Starter=Human/Pro(P1) | Plies=16 | Match=m-mxj1xn24-43a8h ===
+Moves(0-8): [5,5,5,5,5,5,3,3,2,4,4,3,3,3,4,3]
+Places: F1 F2 F3 F4 F5 F6 D1 D2 C1 E1 E2 D3 D4 D5 E3 D6
+AI Evals: p1:F2(sc=-64,d=19,opening_book:cache) p3:F4(sc=-60,d=18,opening_book:cache) p5:F6(sc=-88,d=18,search:cache) p7:D2(sc=-10,d=21,search) p9:E1(sc=62,d=23,search) p11:D3(sc=140,d=24,search) p13:D5(sc=115,d=24,search) p15:D6(sc=187,d=21,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-11T14:15:32.879Z | AI=P2 | Starter=Human/Pro(P1) | Plies=30 | Match=m-mxj2f089-1lq6t ===
+Moves(0-8): [2,4,4,4,4,4,2,2,1,1,0,2,2,1,4,1,4,2,2,7,5,7,7,7,7,8,6,6,6,7]
+Places: C1 E1 E2 E3 E4 E5 C2 C3 B1 B2 A1 C4 C5 B3 E6 B4 E7 C6 C7 H1 F1 H2 H3 H4 H5 I1 G1 G2 G3 H6
+AI Evals: p1:E1(sc=-31,d=18,opening_book:cache) p3:E3(sc=-62,d=19,opening_book:cache) p5:E5(sc=-41,d=19,search:cache) p7:C3(sc=34,d=17,search:cache) p9:B2(sc=396,d=18,search:cache) p11:C4(sc=411,d=19,search) p13:B3(sc=372,d=19,search) p15:B4(sc=345,d=20,search) p17:C6(sc=283,d=19,search) p19:H1(sc=190,d=20,search) p21:H2(sc=162,d=21,search) p23:H4(sc=167,d=21,search) p25:I1(sc=11,d=21,search) p27:G2(sc=-62,d=21,search) p29:H6(sc=-367,d=20,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-11T14:26:15.843Z | AI=P2 | Starter=Human/Pro(P1) | Plies=16 | Match=m-mxj2vqw5-tvn4u ===
+Moves(0-8): [4,4,4,4,6,4,6,6,6,4,8,6,7,5,5,6]
+Places: E1 E2 E3 E4 G1 E5 G2 G3 G4 E6 I1 G5 H1 F1 F2 G6
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book:cache) p5:E5(sc=145,d=16,opening_book) p7:G3(sc=364,d=19,search) p9:E6(sc=487,d=19,search) p11:G5(sc=687,d=18,search) p13:F1(sc=0,d=1,forced_block) p15:G6(sc=1075,d=19,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-11T14:41:17.291Z | AI=P1 | Starter=Computer(P1) | Plies=49 | Match=m-mxj3ahrf-ml8gg ===
+Moves(0-8): [4,4,4,4,4,4,6,6,6,7,7,7,6,6,6,8,4,6,3,2,2,2,2,2,2,2,7,7,7,7,0,0,0,0,5,0,5,5,5,5,5,5,0,0,8,8,3,3,1]
+Places: E1 E2 E3 E4 E5 E6 G1 G2 G3 H1 H2 H3 G4 G5 G6 I1 E7 G7 D1 C1 C2 C3 C4 C5 C6 C7 H4 H5 H6 H7 A1 A2 A3 A4 F1 A5 F2 F3 F4 F5 F6 F7 A6 A7 I2 I3 D2 D3 B1
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E3(sc=170,d=19,opening_book:cache) p4:E5(sc=116,d=17,opening_book:cache) p6:G1(sc=88,d=19,experience_instant:cache) p8:G3(sc=127,d=18,search:cache) p10:H2(sc=176,d=19,search:cache) p12:G4(sc=165,d=18,search) p14:G6(sc=143,d=19,search) p16:E7(sc=214,d=20,search) p18:D1(sc=222,d=21,search) p20:C2(sc=197,d=23,search) p22:C4(sc=146,d=22,search) p24:C6(sc=146,d=23,search) p26:H4(sc=286,d=22,search) p28:H6(sc=275,d=23,search) p30:A1(sc=110,d=24,search) p32:A3(sc=118,d=23,search) p34:F1(sc=116,d=24,search) p36:F2(sc=99976,d=21,search) p38:F4(sc=99978,d=10,search) p40:F6(sc=99980,d=1,search) p42:A6(sc=99982,d=1,search) p44:I2(sc=99984,d=1,search) p46:D2(sc=99986,d=1,search) p48:B1(sc=99988,d=5,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-11T14:43:35.154Z | AI=P1 | Starter=Computer(P1) | Plies=27 | Match=m-mxj3g70q-9lop9 ===
+Moves(0-8): [4,3,4,4,4,4,4,4,3,3,3,3,3,3,8,8,8,2,2,2,7,7,2,7,5,6,5]
+Places: E1 D1 E2 E3 E4 E5 E6 E7 D2 D3 D4 D5 D6 D7 I1 I2 I3 C1 C2 C3 H1 H2 C4 H3 F1 G1 F2
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E2(sc=258,d=19,opening_book:cache) p4:E4(sc=255,d=17,opening_book:cache) p6:E6(sc=297,d=19,search:cache) p8:D2(sc=331,d=20,search:cache) p10:D4(sc=325,d=20,search:cache) p12:D6(sc=314,d=21,search) p14:I1(sc=350,d=22,search) p16:I3(sc=331,d=22,search) p18:C2(sc=355,d=20,search) p20:H1(sc=347,d=21,search) p22:C4(sc=431,d=20,search) p24:F1(sc=632,d=20,search) p26:F2(sc=895,d=21,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-11T14:45:59.641Z | AI=P1 | Starter=Computer(P1) | Plies=25 | Match=m-mxj3j56p-oz0vs ===
+Moves(0-8): [4,4,4,4,4,6,4,4,5,5,6,6,6,6,6,6,5,1,1,1,1,1,1,7,0]
+Places: E1 E2 E3 E4 E5 G1 E6 E7 F1 F2 G2 G3 G4 G5 G6 G7 F3 B1 B2 B3 B4 B5 B6 H1 A1
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E3(sc=170,d=19,opening_book) p4:E5(sc=116,d=17,opening_book:cache) p6:E6(sc=249,d=19,search:cache) p8:F1(sc=308,d=19,search) p10:G2(sc=299,d=21,search) p12:G4(sc=322,d=22,search) p14:G6(sc=381,d=22,search) p16:F3(sc=404,d=22,search) p18:B2(sc=480,d=23,search) p20:B4(sc=461,d=22,search) p22:B6(sc=481,d=22,search) p24:A1(sc=492,d=22,search)
+Invalidated Plies: -
+
+=== [DRAW] 2026-12-11T14:52:07.167Z | AI=P2 | Starter=Human/Pro(P1) | Plies=63 | Match=m-mxj3m969-19irs ===
+Moves(0-8): [4,4,4,4,4,4,4,2,6,7,7,7,7,7,7,7,8,6,6,6,0,6,6,8,6,8,0,0,0,3,3,3,3,3,5,0,0,0,1,1,1,1,2,2,1,3,1,3,1,5,5,5,5,5,5,2,2,2,2,8,8,8,8]
+Places: E1 E2 E3 E4 E5 E6 E7 C1 G1 H1 H2 H3 H4 H5 H6 H7 I1 G2 G3 G4 A1 G5 G6 I2 G7 I3 A2 A3 A4 D1 D2 D3 D4 D5 F1 A5 A6 A7 B1 B2 B3 B4 C2 C3 B5 D6 B6 D7 B7 F2 F3 F4 F5 F6 F7 C4 C5 C6 C7 I4 I5 I6 I7
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book:cache) p5:E6(sc=-87,d=17,opening_book:cache) p7:C1(sc=-55,d=20,search:cache) p9:H1(sc=-53,d=19,search:cache) p11:H3(sc=-57,d=20,search:cache) p13:H5(sc=-78,d=21,search:cache) p15:H7(sc=-97,d=21,search:cache) p17:G2(sc=-80,d=21,search:cache) p19:G4(sc=-66,d=22,search:cache) p21:G5(sc=-30,d=21,search:cache) p23:I2(sc=-49,d=20,search:cache) p25:I3(sc=-67,d=23,search:cache) p27:A3(sc=-33,d=21,search) p29:D1(sc=0,d=25,search) p31:D3(sc=0,d=29,search) p33:D5(sc=0,d=30,search) p35:A5(sc=0,d=28,search) p37:A7(sc=0,d=26,search) p39:B2(sc=0,d=24,search) p41:B4(sc=0,d=22,search) p43:C3(sc=0,d=20,search) p45:D6(sc=0,d=18,search) p47:D7(sc=0,d=16,search) p49:F2(sc=0,d=14,search) p51:F4(sc=0,d=1,forced_block) p53:F6(sc=0,d=10,search) p55:C4(sc=0,d=8,search) p57:C6(sc=0,d=6,search) p59:I4(sc=0,d=0,forced_single_legal) p61:I6(sc=0,d=0,forced_single_legal)
+Invalidated Plies: 35,25,17
+
+=== [INCOMPLETE] 2026-12-11T15:01:02.286Z | AI=P2 | Starter=Human/Pro(P1) | Plies=30 | Match=m-mxj42njq-rn3ji ===
+Moves(0-8): [4,4,4,4,3,4,3,3,3,3,4,5,3,5,5,1,2,2,2,2,2,4,2,3,2,8,8,8,8,0]
+Places: E1 E2 E3 E4 D1 E5 D2 D3 D4 D5 E6 F1 D6 F2 F3 B1 C1 C2 C3 C4 C5 E7 C6 D7 C7 I1 I2 I3 I4 A1
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book:cache) p5:E5(sc=207,d=17,opening_book:cache) p7:D3(sc=199,d=20,search) p9:D5(sc=192,d=19,search) p11:F1(sc=182,d=20,search) p13:F2(sc=187,d=21,search) p15:B1(sc=189,d=21,search) p17:C2(sc=221,d=21,search) p19:C4(sc=259,d=20,search) p21:E7(sc=254,d=20,search) p23:D7(sc=275,d=20,search) p25:I1(sc=315,d=23,search) p27:I3(sc=356,d=22,search) p29:A1(sc=295,d=21,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-11T15:23:20.770Z | AI=P1 | Starter=Computer(P1) | Plies=31 | Match=m-mxj4ox0y-4oumt ===
+Moves(0-8): [4,4,4,4,4,4,4,3,3,3,3,3,3,3,6,8,6,6,6,6,6,6,0,5,5,5,0,0,2,5,5]
+Places: E1 E2 E3 E4 E5 E6 E7 D1 D2 D3 D4 D5 D6 D7 G1 I1 G2 G3 G4 G5 G6 G7 A1 F1 F2 F3 A2 A3 C1 F4 F5
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E3(sc=170,d=19,opening_book:cache) p4:E5(sc=116,d=17,opening_book) p6:E7(sc=58,d=21,search) p8:D2(sc=171,d=22,search) p10:D4(sc=195,d=22,search) p12:D6(sc=220,d=20,search) p14:G1(sc=221,d=20,search) p16:G2(sc=296,d=21,search) p18:G4(sc=277,d=22,search) p20:G6(sc=276,d=22,search) p22:A1(sc=292,d=22,search) p24:F2(sc=349,d=23,search) p26:A2(sc=365,d=21,search) p28:C1(sc=344,d=22,search) p30:F5(sc=394,d=23,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-13T14:12:17.563Z | AI=P2 | Starter=Human/Pro(P1) | Plies=9 | Match=m-mxlxaco4-882b2 ===
+Moves(0-8): [4,4,4,4,4,4,4,2,2]
+Places: E1 E2 E3 E4 E5 E6 E7 C1 C2
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book) p5:E6(sc=-87,d=17,opening_book) p7:C1(sc=-57,d=21,search)
+Invalidated Plies: -
+
+=== [INCOMPLETE] 2026-12-13T14:12:31.578Z | AI=P1 | Starter=Computer(P1) | Plies=14 | Match=m-mxlxamma-gg4q8 ===
+Moves(0-8): [4,4,4,4,4,4,4,6,6,6,6,6,6,6]
+Places: E1 E2 E3 E4 E5 E6 E7 G1 G2 G3 G4 G5 G6 G7
+AI Evals: p0:E1(sc=115,d=19,opening_book:cache) p2:E3(sc=170,d=19,opening_book:cache) p4:E5(sc=116,d=17,opening_book:cache) p6:E7(sc=58,d=21,search:cache) p8:G2(sc=55,d=20,experience_instant) p10:G4(sc=49,d=21,experience_instant) p12:G6(sc=37,d=21,search)
+Invalidated Plies: -
+
+=== [LOSS] 2026-12-14T15:13:49.281Z | AI=P2 | Starter=Human/Pro(P1) | Plies=63 | Match=m-mxnentzy-7yp7g ===
+Moves(0-8): [5,5,5,5,5,3,3,3,3,3,5,3,5,3,4,4,4,2,8,6,8,8,8,7,0,7,7,7,0,0,0,7,7,4,4,4,7,6,8,4,6,2,2,2,2,2,6,8,8,2,6,0,0,0,1,1,1,1,1,1,1,6,6]
+Places: F1 F2 F3 F4 F5 D1 D2 D3 D4 D5 F6 D6 F7 D7 E1 E2 E3 C1 I1 G1 I2 I3 I4 H1 A1 H2 H3 H4 A2 A3 A4 H5 H6 E4 E5 E6 H7 G2 I5 E7 G3 C2 C3 C4 C5 C6 G4 I6 I7 C7 G5 A5 A6 A7 B1 B2 B3 B4 B5 B6 B7 G6 G7
+AI Evals: p1:F2(sc=-64,d=19,opening_book) p3:F4(sc=-60,d=18,opening_book) p5:D1(sc=-87,d=19,search) p7:D3(sc=-70,d=22,search) p9:D5(sc=-65,d=21,search) p11:D6(sc=-30,d=21,search) p13:D7(sc=56,d=21,search) p15:E2(sc=-135,d=21,search) p17:C1(sc=-192,d=21,search) p19:G1(sc=-100,d=22,search) p21:I3(sc=-82,d=23,search) p23:H1(sc=-102,d=22,search) p25:H2(sc=-65,d=23,search) p27:H4(sc=-62,d=22,search) p29:A3(sc=0,d=22,search) p31:H5(sc=0,d=23,search) p33:E4(sc=-450,d=23,search) p35:E6(sc=-99973,d=14,search) p37:G2(sc=-99975,d=20,search) p39:E7(sc=-99977,d=16,search) p41:C2(sc=-99979,d=15,search) p43:C4(sc=-99981,d=1,search) p45:C6(sc=-99983,d=8,search) p47:I6(sc=-99985,d=7,search) p49:C7(sc=-99987,d=1,search) p51:A5(sc=0,d=0,only_safe_move) p53:A7(sc=0,d=0,only_safe_move) p55:B2(sc=0,d=1,forced_block) p57:B4(sc=0,d=0,only_safe_move) p59:B6(sc=0,d=0,only_safe_move) p61:G6(sc=0,d=0,forced_single_legal)
+Invalidated Plies: 49,47,45,43,41,39,37,35,33,31,29,27,25
+
+=== [LOSS] 2026-12-14T15:33:48.899Z | AI=P2 | Starter=Human/Pro(P1) | Plies=63 | Match=m-mxnfeqak-tmdf6 ===
+Moves(0-8): [4,4,4,4,4,4,4,2,6,7,7,7,7,7,3,2,3,2,7,2,2,2,2,3,3,3,3,3,6,6,1,6,7,6,0,0,0,6,6,1,1,1,1,1,0,1,0,0,0,8,8,8,8,8,5,5,5,5,5,5,5,8,8]
+Places: E1 E2 E3 E4 E5 E6 E7 C1 G1 H1 H2 H3 H4 H5 D1 C2 D2 C3 H6 C4 C5 C6 C7 D3 D4 D5 D6 D7 G2 G3 B1 G4 H7 G5 A1 A2 A3 G6 G7 B2 B3 B4 B5 B6 A4 B7 A5 A6 A7 I1 I2 I3 I4 I5 F1 F2 F3 F4 F5 F6 F7 I6 I7
+AI Evals: p1:E2(sc=-143,d=19,opening_book:cache) p3:E4(sc=-54,d=19,opening_book:cache) p5:E6(sc=-87,d=17,opening_book:cache) p7:C1(sc=-57,d=21,search:cache) p9:H1(sc=-53,d=19,search:cache) p11:H3(sc=-57,d=20,search:cache) p13:H5(sc=-78,d=21,search:cache) p15:C2(sc=-23,d=21,search) p17:C3(sc=-24,d=23,search) p19:C4(sc=14,d=21,search) p21:C6(sc=27,d=23,search) p23:D3(sc=-83,d=23,search) p25:D5(sc=-182,d=25,search) p27:D7(sc=-184,d=25,search) p29:G3(sc=0,d=23,search) p31:G4(sc=0,d=26,search) p33:G5(sc=-99971,d=1,search) p35:A2(sc=-99973,d=15,search) p37:G6(sc=-99975,d=11,search) p39:B2(sc=-99977,d=1,search) p41:B4(sc=0,d=1,forced_block) p43:B6(sc=-99981,d=10,search) p45:B7(sc=-99983,d=9,search) p47:A6(sc=-99985,d=1,search) p49:I1(sc=0,d=0,only_safe_move) p51:I3(sc=0,d=0,only_safe_move) p53:I5(sc=0,d=0,only_safe_move) p55:F2(sc=0,d=1,forced_block) p57:F4(sc=-99995,d=1,search) p59:F6(sc=-99997,d=1,search) p61:I6(sc=0,d=0,forced_single_legal)
+Invalidated Plies: 59,57,47,45,43,39,37,35,33,31,29,27,25

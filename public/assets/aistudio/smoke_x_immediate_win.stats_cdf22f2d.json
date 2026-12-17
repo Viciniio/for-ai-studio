@@ -1,0 +1,30 @@
+{
+  "example": "smoke_x_immediate_win",
+  "moves_0_based": [
+    4,
+    0,
+    4,
+    1,
+    4,
+    2,
+    4,
+    3
+  ],
+  "computer_player": 0,
+  "plies": 1,
+  "expected_truth_from_independent_game_oracle": "TRUE_EXPECTED: X has an immediate fifth stone",
+  "stats": {
+    "variables": 17,
+    "clauses": 71,
+    "quantifier_blocks": 1,
+    "move_choices": 1,
+    "gates": 13
+  },
+  "qdimacs_audit": {
+    "variables": 17,
+    "clauses": 71,
+    "quantified_variables": 17,
+    "quantifier_blocks": 1,
+    "max_literal": 17
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Five in Gravity",
+  "description": "9×7 Gravity Connect-5 strategy game powered by a high-speed native bitboard search engine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

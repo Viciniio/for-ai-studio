@@ -1,0 +1,215 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // =========================================================================
+    // Default Deny Catch-All (Pillar 1: Zero Implicit Trust)
+    // =========================================================================
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // =========================================================================
+    // Shared Auth & Validation Helpers
+    // =========================================================================
+    function isSignedIn() {
+      return request.auth != null && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isSignedIn() && request.auth.uid == userId;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 3 && id.size() <= 80 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidHexKey(keyHex) {
+      return keyHex is string && keyHex.size() >= 1 && keyHex.size() <= 20 && keyHex.matches('^[a-fA-F0-9]+$');
+    }
+
+    function isValidLossEntryId(entryId) {
+      return entryId is string && entryId.size() >= 3 && entryId.size() <= 30 && entryId.matches('^[MP]_[a-fA-F0-9]{1,20}(_[0-8])?$');
+    }
+
+    function isValidBoardDocId(boardDocId) {
+      return boardDocId is string && boardDocId.size() == 65 && boardDocId.matches('^[012]{63}_[12]$');
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    // =========================================================================
+    // Entity Validators (Pillar 5: Strict Type, Range & Field Allowlisting)
+    // =========================================================================
+    function isValidMatch(data, userId, matchId) {
+      return data.keys().hasAll([
+        'ownerId', 'matchId', 'outcome', 'aiSide', 'humanSide',
+        'moves', 'places', 'ply', 'aiEvalSummary', 'invalidatedPlies',
+        'clientTimestamp', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'matchId', 'outcome', 'aiSide', 'humanSide',
+        'moves', 'places', 'ply', 'aiEvalSummary', 'invalidatedPlies',
+        'clientTimestamp', 'createdAt', 'updatedAt'
+      ])
+      && data.ownerId == userId
+      && data.matchId == matchId
+      && data.outcome in ['ai_win', 'ai_loss', 'draw', 'incomplete']
+      && data.aiSide is int && data.aiSide in [1, 2]
+      && data.humanSide is int && data.humanSide in [1, 2]
+      && data.humanSide != data.aiSide
+      && data.moves is list && data.moves.size() >= 1 && data.moves.size() <= 63
+      && data.moves[0] is int && data.moves[0] >= 0 && data.moves[0] <= 8
+      && data.moves[data.moves.size() - 1] is int && data.moves[data.moves.size() - 1] >= 0 && data.moves[data.moves.size() - 1] <= 8
+      && data.places is list && data.places.size() == data.moves.size()
+      && data.places[0] is string && data.places[0].size() >= 2 && data.places[0].size() <= 4
+      && data.ply is int && data.ply == data.moves.size()
+      && data.aiEvalSummary is string && data.aiEvalSummary.size() <= 6000
+      && data.invalidatedPlies is list && data.invalidatedPlies.size() <= 63
+      && data.clientTimestamp is string && data.clientTimestamp.size() >= 10 && data.clientTimestamp.size() <= 40
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidExperience(data, userId, keyHex) {
+      return data.keys().hasAll([
+        'ownerId', 'keyHex', 'rawLine', 'bestMove', 'score', 'depth', 'ply', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'keyHex', 'rawLine', 'bestMove', 'score', 'depth', 'ply', 'createdAt', 'updatedAt'
+      ])
+      && data.ownerId == userId
+      && data.keyHex == keyHex
+      && data.rawLine is string && data.rawLine.size() >= 7 && data.rawLine.size() <= 256
+      && data.bestMove is int && data.bestMove >= 0 && data.bestMove <= 8
+      && data.score is int && data.score >= -200000 && data.score <= 200000
+      && data.depth is int && data.depth >= 0 && data.depth <= 64
+      && data.ply is int && data.ply >= 0 && data.ply <= 63
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidLossAvoidance(data, userId, entryId) {
+      return data.keys().hasAll([
+        'ownerId', 'entryId', 'kind', 'keyHex', 'rawLine', 'move', 'lossCount', 'drawCount', 'bias', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'entryId', 'kind', 'keyHex', 'rawLine', 'move', 'lossCount', 'drawCount', 'bias', 'createdAt', 'updatedAt'
+      ])
+      && data.ownerId == userId
+      && data.entryId == entryId
+      && data.kind in ['M', 'P']
+      && isValidHexKey(data.keyHex)
+      && data.rawLine is string && data.rawLine.size() >= 5 && data.rawLine.size() <= 128
+      && data.move is int && data.move >= -1 && data.move <= 8
+      && data.lossCount is int && data.lossCount >= 0 && data.lossCount <= 1000
+      && data.drawCount is int && data.drawCount >= 0 && data.drawCount <= 1000
+      && data.bias is int && data.bias >= -50000 && data.bias <= 50000
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    function isValidClientMove(data, userId, boardDocId) {
+      return data.keys().hasAll([
+        'ownerId', 'boardKey', 'move', 'source', 'score', 'depth', 'createdAt', 'updatedAt'
+      ])
+      && data.keys().hasOnly([
+        'ownerId', 'boardKey', 'move', 'source', 'score', 'depth', 'createdAt', 'updatedAt'
+      ])
+      && data.ownerId == userId
+      && data.boardKey == boardDocId
+      && data.move is int && data.move >= 0 && data.move <= 8
+      && data.source is string && data.source.size() >= 1 && data.source.size() <= 40
+      && data.score is int && data.score >= -200000 && data.score <= 200000
+      && data.depth is int && data.depth >= 0 && data.depth <= 64
+      && data.createdAt is timestamp
+      && data.updatedAt is timestamp;
+    }
+
+    // =========================================================================
+    // Owner-Scoped Subcollections (Pillar 2, 3, 4, 6)
+    // =========================================================================
+    match /users/{userId}/matches/{matchId} {
+      allow get: if isOwner(userId) && (resource == null || existing().ownerId == request.auth.uid);
+      allow list: if isOwner(userId) && existing().ownerId == request.auth.uid;
+      allow create: if isOwner(userId)
+        && isValidId(matchId)
+        && isValidMatch(incoming(), userId, matchId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isOwner(userId)
+        && isValidId(matchId)
+        && isValidMatch(incoming(), userId, matchId)
+        && !(existing().outcome in ['ai_win', 'ai_loss', 'draw'] && incoming().outcome == 'incomplete')
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().moves.size() >= existing().moves.size()
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'outcome', 'moves', 'places', 'ply', 'aiEvalSummary', 'invalidatedPlies', 'clientTimestamp', 'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    match /users/{userId}/experience/{keyHex} {
+      allow get: if isOwner(userId) && (resource == null || existing().ownerId == request.auth.uid);
+      allow list: if isOwner(userId) && existing().ownerId == request.auth.uid;
+      allow create: if isOwner(userId)
+        && isValidHexKey(keyHex)
+        && isValidExperience(incoming(), userId, keyHex)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isOwner(userId)
+        && isValidHexKey(keyHex)
+        && isValidExperience(incoming(), userId, keyHex)
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'rawLine', 'bestMove', 'score', 'depth', 'ply', 'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    match /users/{userId}/lossAvoidances/{entryId} {
+      allow get: if isOwner(userId) && (resource == null || existing().ownerId == request.auth.uid);
+      allow list: if isOwner(userId) && existing().ownerId == request.auth.uid;
+      allow create: if isOwner(userId)
+        && isValidLossEntryId(entryId)
+        && isValidLossAvoidance(incoming(), userId, entryId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isOwner(userId)
+        && isValidLossEntryId(entryId)
+        && isValidLossAvoidance(incoming(), userId, entryId)
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'rawLine', 'lossCount', 'drawCount', 'bias', 'updatedAt'
+        ]);
+      allow delete: if false;
+    }
+
+    match /users/{userId}/clientMoves/{boardDocId} {
+      allow get: if isOwner(userId) && (resource == null || existing().ownerId == request.auth.uid);
+      allow list: if isOwner(userId) && existing().ownerId == request.auth.uid;
+      allow create: if isOwner(userId)
+        && isValidBoardDocId(boardDocId)
+        && isValidClientMove(incoming(), userId, boardDocId)
+        && incoming().createdAt == request.time
+        && incoming().updatedAt == request.time;
+      allow update: if isOwner(userId)
+        && isValidBoardDocId(boardDocId)
+        && isValidClientMove(incoming(), userId, boardDocId)
+        && incoming().createdAt == existing().createdAt
+        && incoming().updatedAt == request.time
+        && incoming().diff(existing()).affectedKeys().hasOnly([
+          'move', 'source', 'score', 'depth', 'updatedAt'
+        ]);
+      allow delete: if isOwner(userId) && (resource == null || existing().ownerId == request.auth.uid);
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "example": "smoke_empty_1ply_false",
+  "moves_0_based": [],
+  "computer_player": 0,
+  "plies": 1,
+  "expected_truth_from_independent_game_oracle": "FALSE_EXPECTED: no player can form five in one future move",
+  "stats": {
+    "variables": 20,
+    "clauses": 93,
+    "quantifier_blocks": 1,
+    "move_choices": 1,
+    "gates": 16
+  },
+  "qdimacs_audit": {
+    "variables": 20,
+    "clauses": 93,
+    "quantified_variables": 20,
+    "quantifier_blocks": 1,
+    "max_literal": 20
+  }
+}

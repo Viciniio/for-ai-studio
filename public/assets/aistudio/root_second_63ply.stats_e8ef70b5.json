@@ -1,0 +1,21 @@
+{
+  "schema": "connect5-9x7-bounded-forced-win-qbf-v1",
+  "rules": {
+    "width": 9,
+    "height": 7,
+    "connect": 5,
+    "gravity": true
+  },
+  "start_moves_0_based": [],
+  "computer_seat": "second",
+  "plies": 63,
+  "formula_result_literal": 31810,
+  "stats": {
+    "variables": 31810,
+    "clauses": 140553,
+    "quantifier_blocks": 64,
+    "move_choices": 63,
+    "gates": 31558
+  },
+  "interpretation": "QBF truth means there exists a legal computer strategy that wins against every legal opponent reply within the encoded horizon. This is not a claim that the 63-ply root formula has been solved."
+}

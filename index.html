@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Five in Gravity — 9×7 Connect-5</title>
+    <meta name="description" content="9×7 Gravity Connect-5 strategy game powered by a high-speed native bitboard search engine." />
+    <meta property="og:title" content="Five in Gravity — 9×7 Connect-5" />
+    <meta property="og:description" content="9×7 Gravity Connect-5 strategy game powered by a high-speed native bitboard search engine." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600&family=Outfit:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      html, body, #root {
+        min-height: 100%;
+        margin: 0;
+        background-color: #f4f6f8;
+        color: #0f172a;
+        font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+      }
+    </style>
+  </head>
+  <body data-state="title">
+    <div id="root"></div>
+    <script>
+      (function () {
+        window.__c5Mounted = false;
+        var bootError = '';
+        var handled = false;
+        var RETRY_KEY = 'c5_boot_retry_ts';
+
+        function canAutoReload() {
+          try {
+            var prev = Number(sessionStorage.getItem(RETRY_KEY) || '0');
+            return !prev || Date.now() - prev > 12000;
+          } catch (e) {
+            return false;
+          }
+        }
+
+        function markReloading() {
+          try {
+            sessionStorage.setItem(RETRY_KEY, String(Date.now()));
+          } catch (e) {}
+        }
+
+        function showRecovery(reason) {
+          if (window.__c5Mounted || handled) return;
+          handled = true;
+          if (canAutoReload()) {
+            markReloading();
+            window.location.reload();
+            return;
+          }
+          var root = document.getElementById('root');
+          if (!root || root.childElementCount > 0) return;
+          var wrap = document.createElement('div');
+          wrap.style.cssText = 'min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px;background:#f4f6f8;';
+          var card = document.createElement('div');
+          card.style.cssText = 'width:100%;max-width:420px;background:#ffffff;border:1px solid #e2e8f0;border-radius:16px;padding:24px;box-shadow:0 10px 25px rgba(15,23,42,0.08);display:flex;flex-direction:column;gap:14px;';
+          var title = document.createElement('h2');
+          title.textContent = 'Five in Gravity';
+          title.style.cssText = 'margin:0;font-size:20px;font-weight:700;color:#0f172a;';
+          var msg = document.createElement('p');
+          msg.textContent = reason || 'The game took longer than expected to load. Tap Reload to try again.';
+          msg.style.cssText = 'margin:0;font-size:14px;line-height:1.5;color:#475569;';
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.textContent = 'Reload Game';
+          btn.style.cssText = 'width:100%;min-height:44px;padding:10px 16px;border:0;border-radius:12px;background:#0f172a;color:#ffffff;font-size:14px;font-weight:600;cursor:pointer;';
+          btn.onclick = function () {
+            try { sessionStorage.removeItem(RETRY_KEY); } catch (e) {}
+            window.location.reload();
+          };
+          card.appendChild(title);
+          card.appendChild(msg);
+          card.appendChild(btn);
+          wrap.appendChild(card);
+          root.appendChild(wrap);
+        }
+
+        window.addEventListener('error', function (ev) {
+          if (window.__c5Mounted) return;
+          var target = ev && ev.target;
+          if (target && target.tagName === 'SCRIPT') {
+            bootError = 'Failed to load an application script.';
+            setTimeout(function () { showRecovery(bootError); }, 300);
+            return;
+          }
+          if (ev && ev.message) {
+            bootError = 'Startup error: ' + ev.message;
+            setTimeout(function () { showRecovery(bootError); }, 300);
+          }
+        }, true);
+
+        window.addEventListener('unhandledrejection', function (ev) {
+          if (window.__c5Mounted) return;
+          var reason = ev && ev.reason;
+          var text = reason && reason.message ? reason.message : String(reason || '');
+          if (text) {
+            bootError = 'Startup error: ' + text;
+          }
+        });
+
+        setTimeout(function () {
+          if (!window.__c5Mounted) {
+            showRecovery(bootError);
+          }
+        }, 4500);
+      })();
+    </script>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
